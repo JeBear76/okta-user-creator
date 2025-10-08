@@ -1,0 +1,14 @@
+- user:
+    name: Bill
+    surname: The Duck
+    email: <put a valid email here>
+    groups: 
+      - Api/Level1
+      - Api/Level3
+- user:
+    name: Bob
+    surname: The Croc
+    email: <put a valid email here>
+    groups:
+      - Api/Level1
+      - Api/Level3
